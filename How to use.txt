@@ -1,0 +1,6 @@
+- launch gemma4 
+ollama pull gemma4
+ollama launch openclaw 
+on project directory
+python bot.py
+
